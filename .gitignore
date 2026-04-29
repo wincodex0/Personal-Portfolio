@@ -31,3 +31,4 @@ Thumbs.db
 # Generated output
 dist/
 build/
+.vercel
