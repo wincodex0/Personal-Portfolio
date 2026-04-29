@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="WinCodex - Software Dev Portfolio showcasing modern web development projects with expertise in HTML, CSS, JavaScript, React, and Node.js">
+    <meta name="keywords" content="web developer, software developer, portfolio, WinCodex, JavaScript, React, Node.js">
+    <meta name="author" content="WinCodex">
+    <title>WinCodex | Software Developer Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="styles-fix.css">
+    <link rel="stylesheet" href="cat.css">
+</head>
+
+<body>
+    <!-- Skip to content link for accessibility -->
+    <a href="#home" class="skip-to-content">Skip to main content</a>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
+        <div class="nav-brand">WinCodex</div>
+        <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+            <span class="hamburger-icon">☰</span>
+        </button>
+        <ul class="nav-menu" role="menubar">
+            <li role="none"><a href="#home" role="menuitem">Home</a></li>
+            <li role="none"><a href="#about" role="menuitem">About</a></li>
+            <li role="none"><a href="#projects" role="menuitem">Projects</a></li>
+            <li role="none"><a href="#contact" role="menuitem">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress" id="scroll-progress"></div>
+
+    <!-- Quote Section -->
+    <section id="quote" class="section quote-section">
+        <div class="container">
+            <blockquote class="binary-quote" data-reveal="zoom">
+                <div class="quote-text-container">
+                    <span class="quote-text"
+                        data-quote='"Our greatest glory is not in never falling, but in rising every time we fall."'>"Our
+                        greatest glory is not in never falling, but in rising every time we fall."</span>
+                </div>
+                <footer class="quote-author" data-author="— Confucius">— Confucius</footer>
+            </blockquote>
+        </div>
+    </section>
+
+    <!-- Home Section -->
+    <section id="home" class="section home-section">
+        <div class="particle-background" aria-hidden="true"></div>
+        <div class="home-content">
+            <div class="home-text" data-reveal="fade-left">
+                <h1 class="greeting-text">Hi, It's</h1>
+                <h2 class="name-text">WinCodex</h2>
+                <p class="tagline">I'm a <span class="highlight">Software Dev</span></p>
+                <p class="home-description">
+                    I'm a passionate Software Dev with expertise in building modern, responsive web applications.
+                    I specialize in creating elegant solutions that combine cutting-edge technology with exceptional
+                    user experiences.
+                </p>
+                <div class="home-buttons">
+                    <a href="#contact" class="cta-button primary">Hire</a>
+                    <a href="#contact" class="cta-button secondary">Contact</a>
+                </div>
+            </div>
+            <div class="home-image" id="profile-container" data-reveal="fade-right">
+                <img src="Me.webp" alt="WinCodex - Software Dev profile picture" class="profile-image base-img"
+                    loading="eager">
+                <img src="Me.webp" alt="" class="profile-image mask-img" aria-hidden="true" loading="eager">
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about-section">
+        <h2 class="section-title" data-reveal="fade-up">About Me</h2>
+        <p class="bio-text" data-reveal="fade-up">
+            I'm a Software Dev with expertise in building modern, responsive websites and applications.
+            As a full-stack developer, I craft seamless user experiences from front-end design to back-end architecture.
+            With a strong foundation in UI/UX principles, I create intuitive interfaces that not only look great but
+            deliver exceptional functionality.
+        </p>
+
+        <!-- Stats Bar -->
+        <div class="stats-bar" data-reveal="zoom">
+            <div class="stat-item">
+                <span class="stat-number" data-count="8">0</span>
+                <span class="stat-label">Projects Built</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number" data-count="12">0</span>
+                <span class="stat-label">Technologies</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number" data-count="3">0</span>
+                <span class="stat-label">Live Sites</span>
+            </div>
+        </div>
+
+        <div class="skills-grid">
+            <div class="skill-card" data-reveal="zoom">
+                <i class="devicon-html5-plain"></i>
+                <span class="skill-tooltip">HTML5</span>
+            </div>
+            <div class="skill-card" data-reveal="zoom">
+                <i class="devicon-css3-plain"></i>
+                <span class="skill-tooltip">CSS3</span>
+            </div>
+            <div class="skill-card" data-reveal="zoom">
+                <i class="devicon-javascript-plain"></i>
+                <span class="skill-tooltip">JavaScript</span>
+            </div>
+            <div class="skill-card" data-reveal="zoom">
+                <i class="devicon-react-original"></i>
+                <span class="skill-tooltip">React</span>
+            </div>
+            <div class="skill-card" data-reveal="zoom">
+                <i class="devicon-nodejs-plain"></i>
+                <span class="skill-tooltip">Node.js</span>
+            </div>
+            <div class="skill-card" data-reveal="zoom">
+                <i class="devicon-python-plain"></i>
+                <span class="skill-tooltip">Python</span>
+            </div>
+            <div class="skill-card" data-reveal="zoom">
+                <i class="devicon-php-plain"></i>
+                <span class="skill-tooltip">PHP</span>
+            </div>
+            <div class="skill-card" data-reveal="zoom">
+                <i class="devicon-git-plain"></i>
+                <span class="skill-tooltip">Git</span>
+            </div>
+            <div class="skill-card" data-reveal="zoom">
+                <i class="devicon-supabase-plain"></i>
+                <span class="skill-tooltip">Supabase</span>
+            </div>
+            <div class="skill-card" data-reveal="zoom">
+                <i class="devicon-firebase-plain"></i>
+                <span class="skill-tooltip">Firebase</span>
+            </div>
+            <div class="skill-card" data-reveal="zoom">
+                <i class="devicon-mysql-plain"></i>
+                <span class="skill-tooltip">SQL</span>
+            </div>
+            <div class="skill-card" data-reveal="zoom">
+                <i class="devicon-figma-plain"></i>
+                <span class="skill-tooltip">Figma</span>
+            </div>
+        </div>
+        <div class="tech-stack">
+            <!-- Tech stack visualization will be styled with CSS -->
+        </div>
+        <a href="Resume-Relampagos.docx.pdf" download="WinCodex-Resume.pdf" class="resume-button">Download Resume</a>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section projects-section">
+        <h2 class="section-title" data-reveal="fade-up">My Projects</h2>
+        <div class="projects-grid">
+            <article class="project-card" data-reveal="flip">
+                <img src="images/projects/abr_mockup.png" alt="ABR Diagnostic Website screenshot"
+                    class="project-thumbnail" loading="lazy">
+                <div class="project-info">
+                    <h3 class="project-name">ABR Diagnostic</h3>
+                    <p class="project-description">A professional medical diagnostic website delivering a streamlined
+                        user experience and reliable service information.</p>
+                    <div class="tech-tags">
+                        <span class="tag">Web Development</span>
+                        <span class="tag">HTML/CSS</span>
+                        <span class="tag">JavaScript</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://abr-diagnostic.com" target="_blank" rel="noopener noreferrer"
+                            class="project-button" style="width: 100%; text-align: center;">Visit abr-diagnostic.com</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="project-card" data-reveal="flip">
+                <img src="images/projects/task_mockup.png" alt="Task Management App project screenshot"
+                    class="project-thumbnail" loading="lazy">
+                <div class="project-info">
+                    <h3 class="project-name">Task Management App</h3>
+                    <p class="project-description">Collaborative task management tool with real-time updates and team
+                        collaboration features.</p>
+                    <div class="tech-tags">
+                        <span class="tag">Vue.js</span>
+                        <span class="tag">Firebase</span>
+                        <span class="tag">Tailwind</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="#" class="project-button">View Project</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="project-card" data-reveal="flip">
+                <img src="images/projects/weather_mockup.png" alt="InspireWallet app screenshot"
+                    class="project-thumbnail" loading="lazy">
+                <div class="project-info">
+                    <h3 class="project-name">InspireWallet</h3>
+                    <p class="project-description">A modern wallet app designed to inspire smart spending habits with a
+                        clean, intuitive interface.</p>
+                    <div class="tech-tags">
+                        <span class="tag">JavaScript</span>
+                        <span class="tag">Web App</span>
+                        <span class="tag">UI/UX</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://inspirewallet.app" target="_blank" rel="noopener noreferrer" class="project-button" style="width: 100%; text-align: center;">Visit inspirewallet.app</a>
+                    </div>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact-section">
+        <h2 class="section-title" data-reveal="fade-up">Get In Touch</h2>
+        <form id="contact-form" class="contact-form" data-reveal="fade-up" action="https://formspree.io/f/xzdagkpe"
+            method="POST" novalidate>
+            <div class="form-group">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" required aria-required="true" aria-describedby="name-error">
+                <span class="error-message" id="name-error" role="alert"></span>
+            </div>
+            <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" required aria-required="true"
+                    aria-describedby="email-error">
+                <span class="error-message" id="email-error" role="alert"></span>
+            </div>
+            <div class="form-group">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="5" required aria-required="true"
+                    aria-describedby="message-error"></textarea>
+                <span class="error-message" id="message-error" role="alert"></span>
+            </div>
+            <!-- Hidden field to specify subject -->
+            <input type="hidden" name="_subject" value="New Contact Form Submission from Portfolio">
+            <!-- Recipient email -->
+            <input type="hidden" name="_replyto" value="sherwinrelampagos021@gmail.com">
+            <!-- Redirect after submission -->
+            <input type="hidden" name="_next" value="thank-you.html">
+            <button type="submit" class="submit-button">Send Message</button>
+        </form>
+        <div class="form-feedback" role="status" aria-live="polite"></div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer class="footer-section" data-reveal="fade-up">
+        <div class="social-links">
+            <a href="https://github.com/wincodex0" target="_blank" rel="noopener noreferrer"
+                aria-label="Visit WinCodex on GitHub">
+                <svg class="icon-github" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"
+                    aria-hidden="true">
+                    <path
+                        d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
+                </svg>
+            </a>
+            <a href="https://www.linkedin.com/in/sherwin-relampagos-4946b3362?utm_source=share_via&utm_content=profile&utm_medium=member_android"
+                target="_blank" rel="noopener noreferrer" aria-label="Visit WinCodex on LinkedIn">
+                <svg class="icon-linkedin" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"
+                    aria-hidden="true">
+                    <path
+                        d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
+                </svg>
+            </a>
+            <a href="https://twitter.com/wincodex" target="_blank" rel="noopener noreferrer"
+                aria-label="Visit WinCodex on Twitter">
+                <svg class="icon-twitter" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"
+                    aria-hidden="true">
+                    <path
+                        d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z" />
+                </svg>
+            </a>
+        </div>
+        <p class="copyright">© 2026 WinCodex. All rights reserved.</p>
+        <button class="back-to-top" aria-label="Back to top">↑</button>
+    </footer>
+
+    <!-- Cursor Glow -->
+    <div class="cursor-glow" id="cursor-glow" aria-hidden="true"></div>
+
+    <script src="https://unpkg.com/@studio-freight/lenis@1.0.39/dist/lenis.min.js"></script>
+    <script src="script.js"></script>
+    <script src="cat.js"></script>
+</body>
+
+</html>
